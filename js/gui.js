@@ -43,6 +43,7 @@ var GUI_control = function () {
         'calibration',
         'setup',
         'osd',
+        'lasertag',
         'profiles',
         'advanced_tuning',
         'mission_control',

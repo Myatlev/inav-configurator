@@ -1761,6 +1761,9 @@
     "portsFunction_HEADTRACKER": {
         "message": "Последовательный трекер головы"
     },
+    "portsFunction_LASERTAG_CONTROLLER": {
+        "message": "LaserTag контроллер"
+    },
     "initialSetupMagCalibEnded": {
         "message": "Калибровка магнитометра <span style=\"color: #37a8db\">завершена</span>"
     },
@@ -4578,6 +4581,9 @@
     "osdGroupGeneral": {
         "message": "Общие"
     },
+    "osdGroupLaserTag": {
+        "message": "LaserTag"
+    },
     "adjustmentsColumnWhenChannel": {
         "message": "когда канал"
     },
@@ -6281,5 +6287,95 @@
     },
     "javascriptOptimizationsApplied": {
         "message": "Применены оптимизации:"
+    },
+    "tabLaserTag": {
+        "message": "LaserTag"
+    },
+    "lasertagPlayerId": {
+        "message": "Player ID (0-7)"
+    },
+    "lasertagPing": {
+        "message": "Пинг"
+    },
+    "lasertagFire": {
+        "message": "Огонь"
+    },
+    "lasertagStatus": {
+        "message": "Статус"
+    },
+    "lasertagResponseWindow": {
+        "message": "Окно ответов"
+    },
+    "lasertagHelp": {
+        "message": "Настройки лазертаг-модуля. Player ID и игровые параметры хранятся во flash полётника (не в ESP): после Save они пишутся в EEPROM и уходят на модуль по UART. Перед Save нужно снять с вооружения (как и для любой записи в EEPROM). Ping/Fire — для стенда. Режим LASERTAG FIRE на вкладке Modes — стрельба с переключателя."
+    },
+    "lasertagPlayerSection": {
+        "message": "Игрок"
+    },
+    "lasertagDebugSection": {
+        "message": "Отладка"
+    },
+    "lasertagDebugNote": {
+        "message": "Ping / Fire отправляются по UART на лазертаг-контроллер для стендовых тестов."
+    },
+    "lasertagConfigured": {
+        "message": "Периферия"
+    },
+    "lasertagPortOpen": {
+        "message": "Порт"
+    },
+    "lasertagReady": {
+        "message": "Модуль готов"
+    },
+    "lasertagActivePlayerId": {
+        "message": "Текущий Player ID"
+    },
+    "lasertagTx": {
+        "message": "TX фреймы"
+    },
+    "lasertagRx": {
+        "message": "RX фреймы"
+    },
+    "lasertagBad": {
+        "message": "Bad фреймы"
+    },
+    "lasertagLastHit": {
+        "message": "Последнее попадание от"
+    },
+    "lasertagClearLog": {
+        "message": "Очистить лог"
+    },
+    "lasertagRespawnTimeout": {
+        "message": "Время респавна (с)"
+    },
+    "lasertagFireRate": {
+        "message": "Скорострельность (RPM)"
+    },
+    "lasertagHitInvulnerability": {
+        "message": "Неуязвимость после хита (мс)"
+    },
+    "lasertagGameState": {
+        "message": "Состояние"
+    },
+    "lasertagDeaths": {
+        "message": "Смерти"
+    },
+    "lasertagRespawnRemaining": {
+        "message": "Респавн через"
+    },
+    "lasertagSaveReboot": {
+        "message": "Сохранить и перезагрузить"
+    },
+    "osdElement_LASERTAG_STATE": {
+        "message": "LaserTag состояние"
+    },
+    "osdElement_LASERTAG_PLAYER": {
+        "message": "LaserTag игрок"
+    },
+    "osdElement_LASERTAG_DEATHS": {
+        "message": "LaserTag смерти"
+    },
+    "osdElement_LASERTAG_MESSAGES": {
+        "message": "LaserTag сообщения"
     }
 }

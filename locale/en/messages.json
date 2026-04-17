@@ -1401,6 +1401,9 @@
     "portsFunction_HEADTRACKER": {
         "message": "Serial Headtracker"
     },
+    "portsFunction_LASERTAG_CONTROLLER": {
+        "message": "LaserTag Controller"
+    },
     "pidTuning_Other": {
         "message": "Other"
     },
@@ -3899,6 +3902,9 @@
     "osdGroupGeneral": {
         "message": "General"
     },
+    "osdGroupLaserTag": {
+        "message": "LaserTag"
+    },
     "osdGroupAltitude": {
         "message": "Altitude"
     },
@@ -6258,6 +6264,96 @@
   },
   "javascriptCompleteExample": {
     "message": "Complete Example"
+  },
+  "tabLaserTag": {
+    "message": "LaserTag"
+  },
+  "lasertagPlayerId": {
+    "message": "Player ID (0-7)"
+  },
+  "lasertagPing": {
+    "message": "Ping"
+  },
+  "lasertagFire": {
+    "message": "Fire"
+  },
+  "lasertagStatus": {
+    "message": "Status"
+  },
+  "lasertagResponseWindow": {
+    "message": "Response Window"
+  },
+  "lasertagHelp": {
+    "message": "LaserTag controller configuration. Player ID and gameplay parameters are stored in flight controller flash (not on the ESP). After Save they are written to EEPROM and sent to the module over UART. Disarm before Save (same rule as other EEPROM writes). Use Ping/Fire for bench tests. Map LASERTAG FIRE on the Modes tab to fire from a switch."
+  },
+  "lasertagPlayerSection": {
+    "message": "Player"
+  },
+  "lasertagDebugSection": {
+    "message": "Debug"
+  },
+  "lasertagDebugNote": {
+    "message": "Ping / Fire are sent over UART to the LaserTag controller for bench testing."
+  },
+  "lasertagConfigured": {
+    "message": "Peripheral"
+  },
+  "lasertagPortOpen": {
+    "message": "Port"
+  },
+  "lasertagReady": {
+    "message": "Module ready"
+  },
+  "lasertagActivePlayerId": {
+    "message": "Active player ID"
+  },
+  "lasertagTx": {
+    "message": "TX frames"
+  },
+  "lasertagRx": {
+    "message": "RX frames"
+  },
+  "lasertagBad": {
+    "message": "Bad frames"
+  },
+  "lasertagLastHit": {
+    "message": "Last hit from"
+  },
+  "lasertagClearLog": {
+    "message": "Clear log"
+  },
+  "lasertagRespawnTimeout": {
+    "message": "Respawn timeout (s)"
+  },
+  "lasertagFireRate": {
+    "message": "Fire rate (RPM)"
+  },
+  "lasertagHitInvulnerability": {
+    "message": "Hit invulnerability (ms)"
+  },
+  "lasertagGameState": {
+    "message": "Game state"
+  },
+  "lasertagDeaths": {
+    "message": "Deaths"
+  },
+  "lasertagRespawnRemaining": {
+    "message": "Respawn in"
+  },
+  "lasertagSaveReboot": {
+    "message": "Save and Reboot"
+  },
+  "osdElement_LASERTAG_STATE": {
+    "message": "LaserTag State"
+  },
+  "osdElement_LASERTAG_PLAYER": {
+    "message": "LaserTag Player"
+  },
+  "osdElement_LASERTAG_DEATHS": {
+    "message": "LaserTag Deaths"
+  },
+  "osdElement_LASERTAG_MESSAGES": {
+    "message": "LaserTag Messages"
   }
 
 }

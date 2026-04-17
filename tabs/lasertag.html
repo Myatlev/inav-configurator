@@ -1,0 +1,139 @@
+<div class="tab-lasertag toolbar_fixed_bottom">
+    <div class="content_wrapper">
+        <div class="tab_title" data-i18n="tabLaserTag">LaserTag</div>
+
+        <div class="note spacebottom">
+            <div class="note_spacer">
+                <p data-i18n="lasertagHelp"></p>
+            </div>
+        </div>
+
+        <div class="cf_column full spacerbottom">
+            <div class="gui_box grey">
+                <div class="gui_box_titlebar">
+                    <div class="spacer_box_title" data-i18n="lasertagPlayerSection"></div>
+                </div>
+                <div class="spacer_box">
+                    <table class="cf_table">
+                        <tr>
+                            <td style="width: 30%;">
+                                <label for="lasertag-player-id" data-i18n="lasertagPlayerId"></label>
+                            </td>
+                            <td>
+                                <input id="lasertag-player-id" type="number" min="0" max="7" value="0" />
+                            </td>
+                            <td style="width: 20%; text-align: right;"></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <label for="lasertag-respawn-timeout" data-i18n="lasertagRespawnTimeout"></label>
+                            </td>
+                            <td>
+                                <input id="lasertag-respawn-timeout" type="number" min="1" max="120" value="8" />
+                            </td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <label for="lasertag-fire-rate" data-i18n="lasertagFireRate"></label>
+                            </td>
+                            <td>
+                                <input id="lasertag-fire-rate" type="number" min="10" max="600" value="120" />
+                            </td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <label for="lasertag-hit-invulnerability" data-i18n="lasertagHitInvulnerability"></label>
+                            </td>
+                            <td>
+                                <input id="lasertag-hit-invulnerability" type="number" min="0" max="5000" value="1000" />
+                            </td>
+                            <td></td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+
+            <div class="gui_box grey">
+                <div class="gui_box_titlebar">
+                    <div class="spacer_box_title" data-i18n="lasertagDebugSection"></div>
+                </div>
+                <div class="spacer_box">
+                    <div class="note">
+                        <div class="note_spacer">
+                            <p data-i18n="lasertagDebugNote"></p>
+                        </div>
+                    </div>
+                    <div class="buttons" style="margin-top: 10px;">
+                        <a href="#" class="save" id="lasertag-send-ping" data-i18n="lasertagPing"></a>
+                        <a href="#" class="save" id="lasertag-send-fire" data-i18n="lasertagFire"></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gui_box grey">
+                <div class="gui_box_titlebar">
+                    <div class="spacer_box_title" data-i18n="lasertagStatus"></div>
+                </div>
+                <div class="spacer_box">
+                    <table class="cf_table">
+                        <tr>
+                            <td data-i18n="lasertagGameState"></td>
+                            <td><span id="lasertag-st-state">-</span></td>
+                            <td data-i18n="lasertagDeaths"></td>
+                            <td><span id="lasertag-st-deaths">0</span></td>
+                        </tr>
+                        <tr>
+                            <td data-i18n="lasertagConfigured"></td>
+                            <td><span id="lasertag-st-configured">-</span></td>
+                            <td data-i18n="lasertagPortOpen"></td>
+                            <td><span id="lasertag-st-port">-</span></td>
+                        </tr>
+                        <tr>
+                            <td data-i18n="lasertagReady"></td>
+                            <td><span id="lasertag-st-ready">-</span></td>
+                            <td data-i18n="lasertagActivePlayerId"></td>
+                            <td><span id="lasertag-st-player">-</span></td>
+                        </tr>
+                        <tr>
+                            <td data-i18n="lasertagRespawnRemaining"></td>
+                            <td><span id="lasertag-st-respawn">0</span></td>
+                            <td data-i18n="lasertagHitInvulnerability"></td>
+                            <td><span id="lasertag-st-invulnerability">0</span></td>
+                        </tr>
+                        <tr>
+                            <td data-i18n="lasertagTx"></td>
+                            <td><span id="lasertag-st-tx">0</span></td>
+                            <td data-i18n="lasertagRx"></td>
+                            <td><span id="lasertag-st-rx">0</span></td>
+                        </tr>
+                        <tr>
+                            <td data-i18n="lasertagBad"></td>
+                            <td><span id="lasertag-st-bad">0</span></td>
+                            <td data-i18n="lasertagLastHit"></td>
+                            <td><span id="lasertag-st-hit">-</span></td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+
+            <div class="gui_box grey">
+                <div class="gui_box_titlebar">
+                    <div class="spacer_box_title" data-i18n="lasertagResponseWindow"></div>
+                    <div style="float: right; padding: 4px 8px;">
+                        <a href="#" class="save" id="lasertag-clear-log" data-i18n="lasertagClearLog"></a>
+                    </div>
+                </div>
+                <div class="spacer_box">
+                    <textarea id="lasertag-response-log" rows="12" style="width: 100%; font-family: monospace;" readonly></textarea>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="content_toolbar">
+        <div class="btn save_btn">
+            <a class="save" href="#" id="lasertag-save-reboot" data-i18n="lasertagSaveReboot"></a>
+        </div>
+    </div>
+</div>

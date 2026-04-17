@@ -235,6 +235,9 @@ $(function() {
                         case 'osd':
                             import('./../tabs/osd').then(() => TABS.osd.initialize(content_ready));
                             break;
+                        case 'lasertag':
+                            import('./../tabs/lasertag').then(() => TABS.lasertag.initialize(content_ready));
+                            break;
                         case 'sensors':
                             import('./../tabs/sensors').then(() => TABS.sensors.initialize(content_ready));
                             break;

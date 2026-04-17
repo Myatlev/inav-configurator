@@ -1181,6 +1181,31 @@ OSD.constants = {
             ]
         },
         {
+            name: 'osdGroupLaserTag',
+            items: [
+                {
+                    name: 'LASERTAG_STATE',
+                    id: 169,
+                    preview: 'STATE:ALIVE'
+                },
+                {
+                    name: 'LASERTAG_PLAYER',
+                    id: 170,
+                    preview: 'PLAYER:3'
+                },
+                {
+                    name: 'LASERTAG_DEATHS',
+                    id: 171,
+                    preview: 'DEATHS:0'
+                },
+                {
+                    name: 'LASERTAG_MESSAGES',
+                    id: 172,
+                    preview: '       LASERTAG MESSAGE       '
+                },
+            ]
+        },
+        {
             name: 'osdGroupTemperature',
             items: [
                 {
